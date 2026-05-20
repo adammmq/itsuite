@@ -1,0 +1,52 @@
+# Security Headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Prevent directory listing
+Options -Indexes
+
+# Custom Error Pages
+ErrorDocument 400 /faa/main/error.php?code=400
+ErrorDocument 401 /faa/main/error.php?code=401
+ErrorDocument 403 /faa/main/error.php?code=403
+ErrorDocument 404 /faa/main/error.php?code=404
+ErrorDocument 405 /faa/main/error.php?code=405
+ErrorDocument 500 /faa/main/error.php?code=500
+ErrorDocument 503 /faa/main/error.php?code=503
+
+# Enable Rewrite Engine
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /faa/
+    
+    # Redirect to error page for invalid methods
+    RewriteCond %{REQUEST_METHOD} !^(GET|POST|PUT|DELETE|OPTIONS)$
+    RewriteRule ^(.*)$ /faa/main/error.php?code=405 [L,R=405]
+    
+    # Protect sensitive files
+    <FilesMatch "\.(htaccess|htpasswd|ini|log|sh|sql|txt)$">
+        Order Allow,Deny
+        Deny from all
+    </FilesMatch>
+    
+    # Allow access to error log for debugging (remove in production)
+    <Files "error_log.txt">
+        Order Allow,Deny
+        Allow from all
+    </Files>
+    
+    # Allow access to receipt files in storage directory
+    RewriteCond %{REQUEST_URI} ^/faa/assets/uploads/storage/receipt-expenses/.*\.(pdf|jpg|jpeg|png|gif|webp|bmp)$ [NC]
+    RewriteRule ^ - [L]
+</IfModule>
+
+# PHP Settings
+<IfModule mod_php.c>
+    php_flag display_errors Off
+    php_flag log_errors On
+    php_value error_log error_log.txt
+</IfModule>

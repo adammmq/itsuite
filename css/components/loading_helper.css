@@ -1,0 +1,57 @@
+.page-enter {
+    opacity: 0;
+    transform: translateY(8px);
+}
+
+.page-enter.page-ready {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 420ms ease, transform 420ms ease;
+}
+
+.reveal-up {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: revealUp 520ms ease forwards;
+    animation-delay: 120ms;
+}
+
+.reveal-delay-1 {
+    animation-delay: 240ms;
+}
+
+@keyframes revealUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.btn-loading {
+    position: relative;
+    pointer-events: none;
+    opacity: 0.92;
+}
+
+.btn-loading::after {
+    content: "";
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    margin-left: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    border-top-color: #ffffff;
+    border-radius: 50%;
+    animation: spin 650ms linear infinite;
+    vertical-align: text-bottom;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

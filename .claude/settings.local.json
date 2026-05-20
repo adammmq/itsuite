@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mysql -u root -e \"DESCRIBE folder_shares;\" itsuite_db)",
+      "Bash(mysql -u root -e \"SHOW TABLES LIKE '%folder%';\" itsuite_db)",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\xampp\\\\htdocs\\\\itsuite_v2\\\\php\\\\api\")"
+    ]
+  }
+}

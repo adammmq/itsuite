@@ -1,0 +1,448 @@
+[13-Apr-2026 18:22:07 Europe/Berlin] PHP Warning:  require_once(C:\xampp\htdocs\itsuite/config/config.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\index.php on line 8
+[13-Apr-2026 18:22:07 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\itsuite/config/config.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\itsuite\index.php:8
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\itsuite\index.php on line 8
+[13-Apr-2026 18:22:20 Europe/Berlin] PHP Warning:  require_once(C:\xampp\htdocs\itsuite/config/config.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\index.php on line 8
+[13-Apr-2026 18:22:20 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\itsuite/config/config.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\itsuite\index.php:8
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\itsuite\index.php on line 8
+[13-Apr-2026 19:00:46 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[HY000] [1049] Unknown database 'fsquare'
+[13-Apr-2026 19:00:54 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[HY000] [1049] Unknown database 'fsquare'
+[13-Apr-2026 19:01:56 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:01:56 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:01:56 UTC] PHP Warning:  file_put_contents(C:\xampp\htdocs\itsuite\header/../network/api/transactions/error_log.txt): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\header\header.php on line 23
+[13-Apr-2026 17:01:56 UTC] PHP Warning:  file_put_contents(C:\xampp\htdocs\itsuite\header/../network/api/transactions/error_log.txt): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\header\header.php on line 23
+[13-Apr-2026 17:01:56 UTC] PHP Warning:  file_put_contents(C:\xampp\htdocs\itsuite\header/../network/api/transactions/error_log.txt): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\header\header.php on line 23
+[13-Apr-2026 17:01:56 UTC] PHP Warning:  file_put_contents(C:\xampp\htdocs\itsuite\header/../network/api/transactions/error_log.txt): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\header\header.php on line 23
+[13-Apr-2026 17:01:56 UTC] PHP Warning:  include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1203
+[13-Apr-2026 17:01:56 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\itsuite\main/../footer/footer.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1203
+[13-Apr-2026 19:03:48 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:03:48 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:03:48 UTC] PHP Warning:  include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1203
+[13-Apr-2026 17:03:48 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\itsuite\main/../footer/footer.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1203
+[13-Apr-2026 19:05:39 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:05:39 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:05:39 UTC] PHP Warning:  include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1203
+[13-Apr-2026 17:05:39 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\itsuite\main/../footer/footer.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1203
+[13-Apr-2026 19:05:49 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:08:16 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:08:16 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:08:16 UTC] PHP Warning:  include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1203
+[13-Apr-2026 17:08:16 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\itsuite\main/../footer/footer.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1203
+[13-Apr-2026 19:10:29 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:10:29 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:10:29 UTC] PHP Warning:  include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1203
+[13-Apr-2026 17:10:29 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\itsuite\main/../footer/footer.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1203
+[13-Apr-2026 19:12:31 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:12:31 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:12:31 UTC] PHP Warning:  include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1203
+[13-Apr-2026 17:12:31 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\itsuite\main/../footer/footer.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1203
+[13-Apr-2026 19:14:29 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:14:29 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:14:29 UTC] PHP Warning:  include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1248
+[13-Apr-2026 17:14:29 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\itsuite\main/../footer/footer.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1248
+[13-Apr-2026 19:14:47 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:14:47 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:14:47 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:14:47 UTC] PHP Warning:  include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1248
+[13-Apr-2026 17:14:47 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\itsuite\main/../footer/footer.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1248
+[13-Apr-2026 19:15:12 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:20:27 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:20:27 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:20:27 UTC] PHP Warning:  include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1248
+[13-Apr-2026 17:20:27 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\itsuite\main/../footer/footer.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1248
+[13-Apr-2026 19:20:29 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:20:31 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:20:32 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:20:32 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:20:32 UTC] PHP Warning:  include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1248
+[13-Apr-2026 17:20:32 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\itsuite\main/../footer/footer.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1248
+[13-Apr-2026 19:20:33 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:21:34 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:21:34 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:21:34 UTC] Unhandled exception: include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php:1248
+[13-Apr-2026 19:21:36 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:24:32 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:24:32 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:24:32 UTC] Unhandled exception: include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php:1248
+[13-Apr-2026 19:24:33 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:24:38 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:24:46 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:24:50 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:24:57 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:24:58 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:24:58 UTC] Unhandled exception: include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php:1248
+[13-Apr-2026 19:25:01 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:25:04 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:27:15 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:27:15 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:27:15 UTC] Unhandled exception: include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php:1243
+[13-Apr-2026 19:27:37 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:27:37 UTC] Unhandled exception: require_once(C:\xampp\htdocs\itsuite\main/../php/includes/dashboard_module_metrics.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php:13
+[13-Apr-2026 19:27:39 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:27:39 UTC] Unhandled exception: require_once(C:\xampp\htdocs\itsuite\php\includes\dashboard_module_metrics.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php:13
+[13-Apr-2026 19:27:42 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:27:44 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:27:52 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:27:52 UTC] Unhandled exception: require_once(C:\xampp\htdocs\itsuite\main/../php/includes/dashboard_module_metrics.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php:13
+[13-Apr-2026 19:30:19 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:30:19 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:30:19 UTC] PHP Warning:  include(C:\xampp\htdocs\itsuite\main/../footer/footer.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1203
+[13-Apr-2026 17:30:19 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\itsuite\main/../footer/footer.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\itsuite\main\dashboard.php on line 1203
+[13-Apr-2026 19:30:40 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:30:40 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:30:53 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:30:55 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:30:56 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:30:57 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:31:00 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:31:17 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:31:17 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:31:27 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:31:30 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:31:38 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 17:31:38 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:32:22 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:36:09 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:39:46 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:42:10 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:42:19 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:43:17 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:45:13 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:45:30 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:45:45 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:46:07 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:47:46 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:47:52 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:47:59 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:48:04 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:48:06 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:56:01 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:57:25 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:57:33 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:57:38 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:57:46 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:58:52 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:59:01 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:59:14 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 17:59:27 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:00:19 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:02:47 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:04:49 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:05:15 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:07:10 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:07:18 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:09:21 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:09:28 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:11:56 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:12:11 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:12:22 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:12:40 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:13:54 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:16:15 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:18:03 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:18:44 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:19:07 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:19:16 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:23:32 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:23:45 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:23:55 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:24:18 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:25:49 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:26:00 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:26:03 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:26:09 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:26:40 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:28:00 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:28:34 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:38:56 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:39:05 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:39:20 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:40:17 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:43:17 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:44:41 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:55:47 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:56:00 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:58:36 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:58:40 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:58:45 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:58:48 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 18:59:00 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:00:08 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:00:11 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:00:15 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:00:18 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:00:37 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:00:39 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:00:40 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:00:41 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:02:11 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:02:33 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:02:42 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:04:47 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:04:55 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:05:09 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:07:08 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:10:20 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:10:23 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:11:10 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:11:22 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:13:10 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:14:27 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:14:30 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:14:35 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:14:39 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:14:45 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:14:47 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:14:48 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:14:53 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:14:54 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:15:15 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:15:21 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:15:27 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:15:56 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:15:58 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:15:59 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:16:07 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:18:41 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:21:52 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:21:56 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:21:58 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:22:02 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:22:05 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:22:08 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:22:11 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:22:15 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:28:28 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:28:31 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:29:20 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:29:26 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:29:57 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:30:00 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:30:07 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:30:10 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:30:21 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:30:26 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:30:34 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:30:48 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:32:34 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:32:39 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:36:11 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:36:23 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:37:05 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:38:40 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:39:17 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:39:22 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:39:30 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:42:23 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:42:28 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:42:55 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:43:01 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:43:33 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:43:45 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:44:38 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:44:45 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:44:59 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:45:37 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:45:50 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:46:07 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:47:03 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:47:13 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:50:59 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:51:57 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:54:16 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:54:24 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 19:54:40 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[13-Apr-2026 20:08:24 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[19-Apr-2026 18:52:52 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'company_email' in 'field list'
+[19-Apr-2026 18:53:03 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'company_email' in 'field list'
+[19-Apr-2026 16:53:03 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.products' doesn't exist
+[19-Apr-2026 18:58:14 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'company_email' in 'field list'
+[19-Apr-2026 16:58:30 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:01:08 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:01:12 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:02:08 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:06:49 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:07:21 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:10:16 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:12:03 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:12:34 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:13:51 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:13:53 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:14:19 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:17:09 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:18:25 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:26:47 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:27:15 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:39:06 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 17:39:13 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:05:49 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:07:11 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:07:21 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:09:44 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:10:07 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:10:16 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:10:20 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:10:38 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:13:29 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:17:25 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:20:05 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:20:41 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:29:09 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:30:31 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:34:28 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:40:24 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:46:02 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:49:07 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:50:14 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:51:22 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:58:13 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 18:58:20 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 19:00:32 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 19:01:14 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 19:01:23 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 19:01:26 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 19:17:52 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 19:18:13 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 19:18:17 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 19:30:29 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 19:30:35 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 19:52:56 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 19:53:07 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 19:56:03 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:05:23 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:06:33 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:10:32 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:10:43 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:13:02 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:13:14 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:13:16 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:13:18 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:13:27 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:15:54 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:15:58 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:16:03 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:16:18 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:16:51 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:23:17 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:24:03 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:43:04 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:54:25 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:54:49 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:56:01 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:56:05 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:59:10 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 20:59:49 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:00:17 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:03:17 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:03:42 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:03:50 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:04:04 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:06:31 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:06:36 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:08:24 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:09:00 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:09:36 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:10:49 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:14:48 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:17:01 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:17:36 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:19:24 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:19:51 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:19:56 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:20:04 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:20:06 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:20:19 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:20:59 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:21:30 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:25:32 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:26:19 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:26:34 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:26:37 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:26:39 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:27:02 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:28:30 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:31:22 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:41:29 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:42:16 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:45:51 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:45:55 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[19-Apr-2026 21:46:00 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[20-Apr-2026 06:46:28 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[21-Apr-2026 04:51:27 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[21-Apr-2026 04:54:48 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[21-Apr-2026 06:31:22 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[21-Apr-2026 06:32:58 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[21-Apr-2026 06:34:21 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[21-Apr-2026 06:34:25 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[21-Apr-2026 06:35:17 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[21-Apr-2026 06:35:44 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[21-Apr-2026 06:36:04 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[21-Apr-2026 06:36:09 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[21-Apr-2026 06:36:17 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[21-Apr-2026 06:38:37 UTC] Dashboard statistics error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuiteqayyum.products' doesn't exist
+[28-Apr-2026 19:00:40 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[HY000] [1049] Unknown database 'itsuiteqayyum'
+[28-Apr-2026 19:02:18 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[HY000] [1049] Unknown database 'itsuiteqayyum'
+[28-Apr-2026 19:02:55 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[HY000] [1049] Unknown database 'itsuiteqayyum'
+[01-May-2026 04:03:14 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[01-May-2026 04:17:18 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[09-May-2026 02:22:12 Asia/Kuala_Lumpur] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'min_gps_accuracy_meters' in 'field list' in C:\xampp\htdocs\itsuite_v2\main\attandance.php:226
+Stack trace:
+#0 C:\xampp\htdocs\itsuite_v2\main\attandance.php(226): PDO->query('SELECT office_l...')
+#1 C:\xampp\htdocs\itsuite_v2\index.php(84): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\itsuite_v2\main\attandance.php on line 226
+[09-May-2026 02:22:16 Asia/Kuala_Lumpur] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'min_gps_accuracy_meters' in 'field list' in C:\xampp\htdocs\itsuite_v2\main\attandance.php:226
+Stack trace:
+#0 C:\xampp\htdocs\itsuite_v2\main\attandance.php(226): PDO->query('SELECT office_l...')
+#1 C:\xampp\htdocs\itsuite_v2\index.php(84): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\itsuite_v2\main\attandance.php on line 226
+[09-May-2026 02:23:11 Asia/Kuala_Lumpur] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.severity' in 'field list' in C:\xampp\htdocs\itsuite_v2\main\attandance.php:625
+Stack trace:
+#0 C:\xampp\htdocs\itsuite_v2\main\attandance.php(625): PDO->query('SELECT s.create...')
+#1 C:\xampp\htdocs\itsuite_v2\index.php(84): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\itsuite_v2\main\attandance.php on line 625
+[09-May-2026 02:23:12 Asia/Kuala_Lumpur] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.severity' in 'field list' in C:\xampp\htdocs\itsuite_v2\main\attandance.php:625
+Stack trace:
+#0 C:\xampp\htdocs\itsuite_v2\main\attandance.php(625): PDO->query('SELECT s.create...')
+#1 C:\xampp\htdocs\itsuite_v2\index.php(84): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\itsuite_v2\main\attandance.php on line 625
+[17-May-2026 19:48:54 Asia/Kuala_Lumpur] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'encryption_type' in 'where clause' in C:\xampp\htdocs\itsuite_v2\php\includes\secure_file_manager.php:523
+Stack trace:
+#0 C:\xampp\htdocs\itsuite_v2\php\includes\secure_file_manager.php(523): PDO->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\itsuite_v2\main\file-manager.php(158): sfmDashboardStats(Object(PDO), 2)
+#2 C:\xampp\htdocs\itsuite_v2\index.php(91): include('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\itsuite_v2\php\includes\secure_file_manager.php on line 523
+[17-May-2026 19:52:02 Asia/Kuala_Lumpur] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S21]: Column already exists: 1060 Duplicate column name 'folder_id' in C:\xampp\htdocs\itsuite_v2\php\includes\secure_file_manager.php:59
+Stack trace:
+#0 C:\xampp\htdocs\itsuite_v2\php\includes\secure_file_manager.php(59): PDO->exec('ALTER TABLE `fi...')
+#1 C:\xampp\htdocs\itsuite_v2\php\includes\secure_file_manager.php(74): sfmAddColumnIfMissing(Object(PDO), 'files', 'folder_id', 'INT(11) NOT NUL...')
+#2 C:\xampp\htdocs\itsuite_v2\php\includes\secure_file_manager.php(187): sfmMigrateLegacySchema(Object(PDO))
+#3 C:\xampp\htdocs\itsuite_v2\php\includes\secure_file_manager.php(564): sfmEnsureSchema(Object(PDO))
+#4 C:\xampp\htdocs\itsuite_v2\main\file-manager.php(158): sfmDashboardStats(Object(PDO), 2)
+#5 C:\xampp\htdocs\itsuite_v2\index.php(91): include('C:\\xampp\\htdocs...')
+#6 {main}
+  thrown in C:\xampp\htdocs\itsuite_v2\php\includes\secure_file_manager.php on line 59
+[17-May-2026 19:53:26 Asia/Kuala_Lumpur] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'f.id' in 'on clause' in C:\xampp\htdocs\itsuite_v2\main\file-manager.php:171
+Stack trace:
+#0 C:\xampp\htdocs\itsuite_v2\main\file-manager.php(171): PDO->query('SELECT fal.*, u...')
+#1 C:\xampp\htdocs\itsuite_v2\index.php(91): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\itsuite_v2\main\file-manager.php on line 171
+[17-May-2026 19:54:02 Asia/Kuala_Lumpur] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'f.id' in 'on clause' in C:\xampp\htdocs\itsuite_v2\main\file-manager.php:171
+Stack trace:
+#0 C:\xampp\htdocs\itsuite_v2\main\file-manager.php(171): PDO->query('SELECT fal.*, u...')
+#1 C:\xampp\htdocs\itsuite_v2\index.php(91): include('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\itsuite_v2\main\file-manager.php on line 171
+[17-May-2026 15:55:18 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[17-May-2026 15:55:22 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[17-May-2026 16:52:40 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[17-May-2026 18:58:08 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[17-May-2026 18:58:15 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it

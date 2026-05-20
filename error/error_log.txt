@@ -1,0 +1,12 @@
+[13-Apr-2026 19:21:34 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:24:32 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:24:32 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:24:33 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:24:58 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:24:58 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:24:58 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:25:01 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:25:04 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:27:15 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:27:15 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist
+[13-Apr-2026 19:27:15 Europe/Berlin] Could not fetch SMTP credentials from database: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itsuite.company' doesn't exist

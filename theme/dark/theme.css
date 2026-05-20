@@ -1,0 +1,82 @@
+/**
+ * IT Suite — dark theme: black base, purple accents, subtle gradients
+ */
+
+:root {
+    --bg-main: #030304;
+    --bg-raised: #0c0c12;
+    --bg-elevated: #12121a;
+    --purple-400: #c084fc;
+    --purple-500: #a855f7;
+    --purple-600: #9333ea;
+    --purple-700: #7e22ce;
+    --purple-900: #581c87;
+    --border-purple: rgba(168, 85, 247, 0.22);
+    --border-purple-strong: rgba(168, 85, 247, 0.38);
+    --gradient-page: linear-gradient(165deg, #0a0612 0%, #030304 45%, #050308 100%);
+    --gradient-surface: linear-gradient(145deg, #14141f 0%, #0a0a10 55%, #0d0818 100%);
+    /* Primary CTA / all gradient buttons (login, dashboard, theme-mapped blues) */
+    --gradient-button: linear-gradient(90deg, #7c3aed 0%, #c026d3 50%, #db2777 100%);
+    --gradient-accent: linear-gradient(90deg, #7c3aed 0%, #c026d3 50%, #db2777 100%);
+    /* Full-width top glow — same ellipse center as shell (sidebar + main). */
+    --gradient-glow: radial-gradient(ellipse 90% 55% at 50% -15%, rgba(124, 58, 237, 0.38), transparent 58%);
+    --text-primary: #fafafa;
+    --text-muted: #a1a1aa;
+}
+
+body {
+    background-color: var(--bg-main);
+    background-image: var(--gradient-glow), var(--gradient-page);
+    background-attachment: fixed;
+    color: var(--text-primary);
+}
+
+/* Cards / panels in app shell */
+body.dark-mode .bg-white,
+body.dark-mode .dark\:bg-gray-800 {
+    background: var(--gradient-surface) !important;
+    border-color: var(--border-purple) !important;
+    box-shadow: 0 1px 0 rgba(168, 85, 247, 0.08) inset;
+}
+
+body.dark-mode .border-gray-200,
+body.dark-mode .dark\:border-gray-700 {
+    border-color: rgba(88, 28, 135, 0.35) !important;
+}
+
+body.dark-mode .shadow-sm,
+body.dark-mode .shadow-lg {
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(124, 58, 237, 0.12) !important;
+}
+
+/* Primary action buttons using blue classes → purple read */
+body.dark-mode .bg-\[\#000080\],
+body.dark-mode .dark\:bg-blue-600 {
+    background: var(--gradient-button) !important;
+    border: none !important;
+}
+
+body.dark-mode .hover\:bg-\[\#0000a0\]:hover,
+body.dark-mode .dark\:hover\:bg-blue-700:hover {
+    filter: brightness(1.08);
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.35);
+}
+
+/* Links that were pure blue accent */
+body.dark-mode .text-blue-600,
+body.dark-mode .dark\:text-blue-400,
+body.dark-mode .hover\:text-blue-600:hover {
+    color: var(--purple-400) !important;
+}
+
+/* Primary CTA — login, errors, logout confirm, etc. */
+.itsuite-gradient-btn {
+    background: var(--gradient-button) !important;
+    color: #fafafa !important;
+    border: none !important;
+}
+
+.itsuite-gradient-btn:hover {
+    filter: brightness(1.06);
+    box-shadow: 0 0 24px rgba(168, 85, 247, 0.35);
+}

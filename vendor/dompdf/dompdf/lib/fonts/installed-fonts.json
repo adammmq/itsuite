@@ -1,0 +1,9 @@
+{
+    "poppins": {
+        "300": "C:\\xampp\\htdocs\\faa\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_300_7bd74212042e2303e96e1e2a59c91153",
+        "normal": "C:\\xampp\\htdocs\\faa\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_normal_41eae6f88194706e4cb26de3ac737d8a",
+        "500": "C:\\xampp\\htdocs\\faa\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_500_2a496847b9018af565e71324a9cbc097",
+        "600": "C:\\xampp\\htdocs\\faa\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_600_154dcc58b1e77916e556017f33cbcd2e",
+        "bold": "poppins_bold_c611dfa86762dbed0a7fd1e3d5f1a36c"
+    }
+}

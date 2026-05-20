@@ -1,0 +1,4 @@
+[19-Apr-2026 19:31:06 UTC] Invite user mail error: Invalid address:  (From): noreply@localhost
+[19-Apr-2026 19:31:16 UTC] Invite user mail error: Invalid address:  (From): noreply@localhost
+[19-Apr-2026 20:05:39 UTC] Invite user error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`itsuiteqayyum`.`users`, CONSTRAINT `users_ibfk_1` FOREIGN KEY (`role_id`) REFERENCES `roles` (`role_id`))
+[19-Apr-2026 20:06:47 UTC] Invite user error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`itsuiteqayyum`.`users`, CONSTRAINT `users_ibfk_1` FOREIGN KEY (`role_id`) REFERENCES `roles` (`role_id`))

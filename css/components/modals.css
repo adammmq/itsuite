@@ -1,0 +1,52 @@
+/* Shared app dialogs (logout, confirm, etc.) — matches sidebar modal behavior */
+@keyframes modalFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes modalFadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes modalSlideOut {
+    from {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.95) translateY(-10px);
+    }
+}
+
+.modal-overlay {
+    animation: modalFadeIn 0.2s ease-out;
+}
+
+.modal-overlay.closing {
+    animation: modalFadeOut 0.2s ease-in;
+}
+
+.modal-panel {
+    animation: modalSlideIn 0.3s ease-out;
+}
+
+.modal-panel.closing {
+    animation: modalSlideOut 0.3s ease-in;
+}
+
+.modal-hidden {
+    display: none !important;
+}

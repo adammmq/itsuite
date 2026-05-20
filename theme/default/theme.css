@@ -1,0 +1,18 @@
+/**
+ * Default Theme
+ * 
+ * Light theme styles.
+ */
+
+:root {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8f9fa;
+    --text-primary: #212529;
+    --text-secondary: #6c757d;
+    --border-color: #dee2e6;
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
